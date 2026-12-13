@@ -1,0 +1,35 @@
+Créditos de imágenes - Librotrack
+=================================
+
+Proyecto académico de demostración. Las imágenes se usan únicamente con fines educativos.
+
+1) Fondo del index
+   Archivo: Imagenes/fondo-biblioteca.jpg
+   Obra: "Long Room Interior, Trinity College Dublin, Ireland"
+   Autor: David Iliff (Diliff)
+   Licencia: CC BY-SA 4.0
+   Fuente: https://commons.wikimedia.org/wiki/File:Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg
+
+2) Portadas de libros
+   Archivos: Imagenes/portadas/*.jpg
+   Fuente: Open Library Covers API (https://covers.openlibrary.org)
+   Los derechos de cada portada pertenecen a sus editoriales o autores.
+   Se descargaron para el catálogo de demostración del proyecto.
+
+3) Portada de Cien años de soledad
+   Archivo: Imagenes/Cien-anos-de-Soledad-50-Aniversario-1141x1536.jpg
+   Material previo del proyecto. Los derechos pertenecen a la editorial.
+
+4) Imágenes previas del proyecto
+   Archivos: Imagenes/Principal.png, Imagenes/ballenaBilblioteca.png,
+   Imagenes/pngtree-the-book-no-background-png-image_9043496.png
+   Material previo del proyecto.
+
+5) Ícono del sitio (favicon)
+   Generado en línea con SVG dentro de cada página HTML, con los colores del proyecto.
+
+6) Música de fondo
+   Archivo: Audios/Musica de fondo.mp3
+   Material previo del proyecto.
+
+Nota: Materialize CSS/JS se distribuye bajo licencia MIT; revisa la carpeta "licenses".

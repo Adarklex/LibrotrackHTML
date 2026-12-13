@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Regístrate como usuario de Librotrack para solicitar libros de la biblioteca." />
+    <title>Registro de usuarios | Librotrack</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3Crect%20width='100'%20height='100'%20rx='22'%20fill='%2366b2a0'/%3E%3Cpath%20d='M50%2030c-7-4-16-5-24-3v44c8-2%2017-1%2024%203%207-4%2016-5%2024-3V27c-8-2-17-1-24%203z'%20fill='%23ffffff'/%3E%3Cpath%20d='M50%2030v44'%20stroke='%234e796b'%20stroke-width='4'/%3E%3C/svg%3E" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link type="text/css" rel="stylesheet" href="css/materialize.min.css" />
+    <link type="text/css" rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-wrapper">
+            <a href="index.html" class="brand-logo">
+                <img src="Imagenes/pngtree-the-book-no-background-png-image_9043496.png" alt="Libro abierto" class="logo" />
+                <span>Librotrack</span>
+            </a>
+            <a href="#" data-target="menu-lateral" class="sidenav-trigger hide-on-large-only" aria-label="Abrir menú de navegación">
+                <i class="material-icons">menu</i>
+            </a>
+            <ul class="right menu-escritorio hide-on-med-and-down">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="Buscarlibros.html">Buscar Libros</a></li>
+                <li><a href="Prestamos.html">Préstamos</a></li>
+                <li><a class="activo" href="Ingresar.html">Ingresar</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <ul id="menu-lateral" class="sidenav">
+        <li>
+            <div class="sidenav-header">
+                <img src="Imagenes/pngtree-the-book-no-background-png-image_9043496.png" alt="" class="sidenav-logo" />
+                <span>Librotrack</span>
+            </div>
+        </li>
+        <li><a href="index.html"><i class="material-icons">home</i>Inicio</a></li>
+        <li><a href="Buscarlibros.html"><i class="material-icons">search</i>Buscar Libros</a></li>
+        <li><a href="Prestamos.html"><i class="material-icons">swap_horiz</i>Préstamos</a></li>
+        <li><a class="activo" href="Ingresar.html"><i class="material-icons">login</i>Ingresar</a></li>
+    </ul>
+
+    <main class="contenido-principal">
+        <div class="container">
+            <div class="page-head registro-cabecera">
+                <h1>Registro de usuarios</h1>
+                <p>Completa tus datos para solicitar libros en préstamo. Los campos marcados son necesarios para el registro de demostración.</p>
+            </div>
+
+            <div class="card card-registro">
+                <div class="card-content">
+                    <form id="form-registro" novalidate>
+                        <div class="form-grid">
+                            <div class="campo span-2">
+                                <label class="campo-label" for="name">Nombres y apellidos</label>
+                                <input class="campo-texto" id="name" type="text" placeholder="Ej. Brayan Alexander Sarmiento" autocomplete="name" required />
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo-label" for="birthdate">Fecha de nacimiento</label>
+                                <input class="campo-fecha" id="birthdate" type="date" required />
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo-label" for="gender">Género</label>
+                                <select id="gender" class="campo-select" required>
+                                    <option value="" disabled selected>Seleccione su género</option>
+                                    <option value="Masculino">Masculino</option>
+                                    <option value="Femenino">Femenino</option>
+                                    <option value="Otro">Otro</option>
+                                </select>
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo-label" for="email">Correo electrónico</label>
+                                <input class="campo-texto" id="email" type="email" placeholder="pepito@gmail.com" autocomplete="email" required />
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo-label" for="estrato">Estrato</label>
+                                <select id="estrato" class="campo-select" required>
+                                    <option value="" disabled selected>Seleccione su estrato</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                </select>
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo-label" for="password">Contraseña</label>
+                                <input class="campo-texto" id="password" type="password" placeholder="Mínimo 8 caracteres" autocomplete="new-password" required />
+                                <span class="campo-ayuda">Debe tener al menos 8 caracteres.</span>
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo-label" for="password2">Confirmar contraseña</label>
+                                <input class="campo-texto" id="password2" type="password" placeholder="Repite tu contraseña" autocomplete="new-password" required />
+                            </div>
+
+                            <div class="campo span-2">
+                                <label class="campo-label" for="address">Dirección</label>
+                                <textarea id="address" class="campo-texto" placeholder="Dirección de residencia"></textarea>
+                            </div>
+
+                            <div class="campo span-2">
+                                <span class="campo-label">Escolaridad</span>
+                                <div class="opciones-radio">
+                                    <label>
+                                        <input class="with-gap" name="escolaridad" type="radio" value="Primaria" />
+                                        <span>Primaria</span>
+                                    </label>
+                                    <label>
+                                        <input class="with-gap" name="escolaridad" type="radio" value="Secundaria" />
+                                        <span>Secundaria</span>
+                                    </label>
+                                    <label>
+                                        <input class="with-gap" name="escolaridad" type="radio" value="Técnico/Tecnólogo" />
+                                        <span>Técnico/Tecnólogo</span>
+                                    </label>
+                                    <label>
+                                        <input class="with-gap" name="escolaridad" type="radio" value="Profesional" />
+                                        <span>Profesional</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="campo span-2">
+                                <label>
+                                    <input type="checkbox" id="terminos" class="filled-in" />
+                                    <span>Acepto los términos y condiciones de Librotrack</span>
+                                </label>
+                            </div>
+
+                            <div class="form-botones span-2">
+                                <button class="btn waves-effect waves-light" type="submit">
+                                    Registrar<i class="material-icons">send</i>
+                                </button>
+                                <a href="Ingresar.html" class="btn-flat">¿Ya tienes cuenta? Ingresa aquí</a>
+                            </div>
+
+                            <p class="card-ayuda span-2">Demostración sin base de datos: los datos se validan en el navegador y no se envían a ningún servidor.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="page-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h5>Librotrack</h5>
+                    <p class="footer-desc">Sistema de gestión bibliotecaria</p>
+                    <p class="elaborado">Elaborado por: <strong>Brayan Alexander Sarmiento Reyes</strong></p>
+                    <div class="reproductor">
+                        <audio id="audio-fondo" loop preload="metadata">
+                            <source src="Audios/Musica de fondo.mp3" type="audio/mpeg" />
+                            Tu navegador no soporta la reproducción de audio.
+                        </audio>
+                        <div class="rep-fila">
+                            <button type="button" id="rep-play" class="rep-play" aria-label="Reproducir música de fondo">
+                                <i id="rep-icono" class="material-icons">play_arrow</i>
+                            </button>
+                            <div class="rep-info">
+                                <p class="rep-titulo">Música de fondo</p>
+                                <p class="rep-tiempo"><span id="rep-actual">0:00</span> / <span id="rep-duracion">0:00</span></p>
+                            </div>
+                            <i class="material-icons rep-volumen-icono">volume_up</i>
+                            <input type="range" id="rep-volumen" class="rep-volumen" min="0" max="1" step="0.05" value="0.5" aria-label="Volumen de la música" />
+                        </div>
+                        <input type="range" id="rep-progreso" class="rep-progreso" min="0" max="100" step="0.1" value="0" aria-label="Progreso de la canción" />
+                    </div>
+                </div>
+                <div>
+                    <h5>Redes de contacto</h5>
+                    <ul class="redes">
+                        <li><a href="#!">Facebook</a></li>
+                        <li><a href="#!">Twitter</a></li>
+                        <li><a href="#!">Instagram</a></li>
+                        <li><a href="#!">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">© 2026 Copyright Librotrack</div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="js/materialize.min.js"></script>
+    <script type="text/javascript" src="js/app.js"></script>
+</body>
+</html>
